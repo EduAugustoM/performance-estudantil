@@ -42,7 +42,7 @@ def main() -> None:
     st.set_page_config(page_title="Painel de Desempenho dos Estudantes", layout="wide")
 
     with st.sidebar:
-        st.title("Analytics Educacional")
+        st.title("Análise Educacional")
         st.caption("UCI Student Performance (id=320)")
 
     df_all, model_result = _build_dataset()
