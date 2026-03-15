@@ -6,6 +6,8 @@ Dashboard web interativo para análise e monitoramento do desempenho acadêmico 
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.31+-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
+**Desenvolvido por [Eduardo Augusto](https://github.com/eduaugustom)**
+
 ---
 
 ## Funcionalidades
