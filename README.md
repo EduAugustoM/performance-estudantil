@@ -6,6 +6,10 @@ Dashboard web interativo para análise e monitoramento do desempenho acadêmico 
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.31+-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
+<p align="center">
+  <img src="images/cover_app.png" alt="Visão do Student Performance Dashboard" width="800"/>
+</p>
+
 **Desenvolvido por [Eduardo Augusto](https://github.com/eduaugustom)**
 
 ---
@@ -34,8 +38,8 @@ Dashboard web interativo para análise e monitoramento do desempenho acadêmico 
 1. **Clone o repositório**
 
 ```bash
-git clone https://github.com/SEU_USUARIO/student-performance-dashboard.git
-cd student-performance-dashboard
+git clone https://github.com/EduAugustoM/performance-estudantil.git
+cd performance-estudantil
 ```
 
 2. **Crie e ative um ambiente virtual (recomendado)**
@@ -63,6 +67,25 @@ streamlit run app.py
 ```
 
 O app abrirá no navegador (geralmente em `http://localhost:8501`). Os dados são obtidos automaticamente via UCI ML Repository (id=320) e cacheados localmente.
+
+---
+
+## Deploy (Streamlit Community Cloud)
+
+O projeto está pronto para deploy no [Streamlit Community Cloud](https://share.streamlit.io/). O repositório no GitHub é: [EduAugustoM/performance-estudantil](https://github.com/EduAugustoM/performance-estudantil).
+
+### Como publicar
+
+1. Acesse **[share.streamlit.io](https://share.streamlit.io/)** e faça login com sua conta GitHub.
+2. Clique em **"New app"**.
+3. Preencha:
+   - **Repository**: `EduAugustoM/performance-estudantil`
+   - **Branch**: `main`
+   - **Main file path**: `app.py`
+4. (Opcional) Em **"Advanced settings"** você pode escolher a versão do Python (o padrão é 3.12).
+5. Clique em **"Deploy"**.
+
+O Cloud usará o `requirements.txt` da raiz do repositório para instalar as dependências. Após o build, o app ficará disponível em uma URL como `https://seu-app.streamlit.app`.
 
 ---
 

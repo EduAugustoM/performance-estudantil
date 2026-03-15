@@ -1,3 +1,5 @@
+# Dependências para execução local e Streamlit Community Cloud
+# Versões compatíveis com Python 3.10–3.12
 streamlit>=1.31
 pandas>=2.0
 numpy>=1.24

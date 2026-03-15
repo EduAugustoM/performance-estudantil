@@ -1,0 +1,10 @@
+# Configuração para execução local e Streamlit Community Cloud
+# https://docs.streamlit.io/streamlit-community-cloud/get-started/deploy-an-app/app-configuration
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
